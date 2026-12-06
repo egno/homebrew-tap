@@ -1,6 +1,6 @@
 cask "foci" do
-  version "1.0.4"
-  sha256 "9220dbae6b07d0719f494562aa76fe6801d6010b5e443afabde0f942fcc591eb"
+  version "1.1.0"
+  sha256 "b54d9272b8a462359f49df127461ebba98281fbd3d1a02519af90c036b30f52b"
 
   url "https://github.com/egno/foci/releases/download/v#{version}/Foci-#{version}.dmg"
   name "Foci"
